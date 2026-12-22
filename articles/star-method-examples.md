@@ -3,7 +3,7 @@ title: "STAR Method: How to Answer, With 4 Worked Examples"
 meta_title: "STAR Method: How to Answer, With 4 Worked Examples"
 description: "The STAR method turns a vague interview answer into a clear story. See how to split your time, with four worked examples, including a failure."
 keyword: "star method"
-date: "2027-01-04"
+date: "2027-01-03"
 checked: true
 ---
 

@@ -3,7 +3,7 @@ title: "How to Track Job Applications Without Losing Any"
 meta_title: "How to Track Job Applications Without Losing Any"
 description: "Track job applications with one simple sheet: the nine columns you need, a weekly routine, and what LinkedIn and Indeed can and can't track for you."
 keyword: "how to track job applications"
-date: "2027-01-12"
+date: "2027-01-10"
 checked: true
 ---
 

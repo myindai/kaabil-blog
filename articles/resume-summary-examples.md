@@ -3,7 +3,7 @@ title: "Resume Summary Examples and a Simple Formula"
 meta_title: "Resume Summary Examples and a Simple Formula"
 description: "Eight resume summary examples for students, career changers, retail, support and managers, plus a three-part formula to write yours in ten minutes."
 keyword: "resume summary examples"
-date: "2027-01-18"
+date: "2027-01-16"
 checked: true
 ---
 
